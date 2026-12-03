@@ -1,0 +1,3 @@
+Taruh foto kenanganmu di folder ini (misalnya: foto1.jpg, foto2.jpg, foto3.jpg).
+Lalu buka config.js di folder utama dan isi properti image, contoh:
+image: "assets/foto1.jpg"
